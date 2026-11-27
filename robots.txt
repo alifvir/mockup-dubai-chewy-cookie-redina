@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mockup-dubai-chewy-cookie-redina.pages.dev/sitemap.xml

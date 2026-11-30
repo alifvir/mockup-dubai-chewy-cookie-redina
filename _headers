@@ -1,7 +1,21 @@
+/
+  Cache-Control: no-cache, must-revalidate
+/01-kemasan-emas/*
+  Cache-Control: no-cache, must-revalidate
+/02-poster-gelap/*
+  Cache-Control: no-cache, must-revalidate
+/03-rak-terang/*
+  Cache-Control: no-cache, must-revalidate
+/404.html
+  Cache-Control: no-cache, must-revalidate
+/robots.txt
+  Cache-Control: no-cache, must-revalidate
+/sitemap.xml
+  Cache-Control: no-cache, must-revalidate
 /assets/*
   Cache-Control: public, max-age=604800
 /preview/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=3600
 
 /*
   X-Content-Type-Options: nosniff

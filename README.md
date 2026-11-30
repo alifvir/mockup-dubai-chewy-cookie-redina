@@ -1,10 +1,9 @@
-# Mockup — Dubai Chewy Cookie Redina
+# Mockup — Cokelat Dubai Redina
 
-Tiga arah desain website untuk **Redina — Dubai Chewy Cookie** (cokelat dadu isi
+Tiga arah desain website untuk **Redina — Cokelat Dubai** (cokelat dadu isi
 kunafa, Balaraja). Ini mockup pembanding, bukan situs produksi.
 
 - Live: https://mockup-dubai-chewy-cookie-redina.pages.dev
-- Folder sumber di mesin: `D:\Alif\Project\UMKM\dubai-chewy-cookie\mockup`
 - Isi repo ini = salinan `mockup/_site` (tanpa PNG pratinjau 3 MB).
 
 ## Isi
@@ -23,9 +22,9 @@ preview/                thumbnail galeri 820px
 
 | Hal | Nilai |
 |---|---|
-| Ukuran & harga | Pouch 10 pcs/85 g Rp16.000 · Toples 17 pcs/185 g Rp26.000 · Box 25 pcs/200 g Rp40.000 · Box emas 36 pcs/300 g Rp51.000 |
+| Ukuran & harga | Pack 10 pcs/85 g Rp16.000 · Pack 17 pcs/185 g Rp26.000 · Pack 25 pcs/200 g Rp40.000 · Pack 36 pcs/300 g Rp51.000 |
 | Rasa | Tiramisu, Stroberi, Matcha |
-| Pengambilan | COD, minimal 10 toples/pouch |
+| Pengambilan | Ambil di toko tanpa minimum; COD antar sekitar gratis; COD luar area berbayar (ojek online), minimum 10 pack |
 | WhatsApp | 0856-9200-5628 |
 | Alamat | Perum Royal Permata Balaraja Blok C12 No 7, RT 018/002, Saga, Balaraja, Tangerang 15610 |
 | Jam buka | 09.00–18.00 |
@@ -37,4 +36,4 @@ output directory `/`, production branch `main`. Push ke `main` = rilis.
 
 Peta memakai gambar statis OpenStreetMap sebagai default; tombol "Peta interaktif"
 menukarnya dengan iframe Google. Alasannya ada di
-`UMKM/dubai-chewy-cookie/BACA-DULU.md` di repo kerja utama.
+Catatan kerja ada di repo kerja utama (privat).
